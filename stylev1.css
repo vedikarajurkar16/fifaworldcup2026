@@ -1,0 +1,87 @@
+.navbar a
+            {
+                color:white;
+        }
+        .navbar a:hover
+        {
+          color:red;
+    box-shadow: 2px 2px 9px  whitesmoke;
+    padding: 6px 10px;
+    border-radius: 5px;   
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        body 
+        {
+background-color: black;
+font-size:20px;
+font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+        }
+        header 
+        {
+                display: flex;
+justify-content:left;
+justify-items:left;
+gap:7px;
+padding: 10 20;
+        }
+        header img
+        {
+          height:60;
+          width:80;
+overflow: hidden;
+        }
+        header img:hover
+        {
+          transform:scale(1.2);
+          cursor: pointer;
+        }
+        header h1
+        {
+          margin: 0; 
+          color: white; 
+          font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;;
+          font-size: 15;
+        }
+        h2
+        {
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+               color:red;
+
+        }
+        /*images css*/
+.mix-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 20px;
+        }
+
+        .mix-card {
+            background-color: #181818;
+            padding: 15px;
+            border-radius: 12px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .mix-card:hover {
+            background-color: #282828;
+            transform: scale(1.03);
+        }
+
+        .mix-card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .mix-card h3 {
+            color: white;
+            font-size: 16px;
+            margin-bottom: 3px;
+        }
+
+        .mix-card p {
+            font-size: 13px;
+            color: #aaa;
+        }
